@@ -196,6 +196,10 @@ export default function Navbar({ onOpenApply }: NavbarProps) {
           href: "/courses/japanese-language-courses/",
         },
         {
+          label: t.nav.japaneseMorning,
+          href: "/courses/japanese-language-courses/morning/",
+        },
+        {
           label: t.nav.japaneseAfternoon,
           href: "/courses/japanese-language-courses/afternoon/",
         },

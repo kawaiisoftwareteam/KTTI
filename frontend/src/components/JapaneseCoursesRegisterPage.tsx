@@ -51,7 +51,7 @@ export default function JapaneseCoursesRegisterPage() {
             শিক্ষকদের মাধ্যমে জাপানিজ ভাষা কোর্স করানো হয়।
           </p>
           <p className="mt-3 text-[0.9rem] sm:text-base text-neutral-600 leading-relaxed max-w-3xl">
-            দুপুর, সন্ধ্যা, অনলাইন ও ৫ ঘণ্টার কোর্স আছে। যারা চাকরি করেন,
+            সকাল, দুপুর, সন্ধ্যা, অনলাইন ও ৫ ঘণ্টার কোর্স আছে। যারা চাকরি করেন,
             তাঁদের জন্যও বিশেষ সুবিধাজনক সময়ের কোর্স আছে।
           </p>
           <a

@@ -15,6 +15,7 @@
  * until matching questions exist on each Google Form.
  *
  * Catalog = only courses with a dedicated Google Form:
+ *   morning    (form 1FAIpQLSdUOmjj1e03fEIS_Lg0cyv5iOo5ksMWqzjYO5G2zCYRuzsq4w)
  *   afternoon  1Q_fx3jL7wNJPiAXDlC86Z1kY4-tWw44aWkI3bKZsvFk
  *   evening    19G6k0auLt_GjW6kOvapS8n3X0VxsXKO2-FjfVsCw1kU
  *   online     1Xn2__8LSYtngvEA1MGXyuC1P5Rnrtxj1QrscE9KR6f4
@@ -29,6 +30,7 @@ export const JP_COURSE_FORM_ENTRIES = {
 } as const;
 
 export type JapaneseCourseId =
+  | "morning"
   | "afternoon"
   | "evening"
   | "online"
@@ -62,10 +64,13 @@ export type JapaneseCoursePackage = {
   cta: string;
   /** Show language / skill / both selector */
   showInterest: boolean;
+  /** Only name / address / mobile / comments — mirrors the Google Form exactly */
+  simpleForm?: boolean;
   formAction: string;
   formViewUrl: string;
 };
 
+const MORNING_ID = "1FAIpQLSdUOmjj1e03fEIS_Lg0cyv5iOo5ksMWqzjYO5G2zCYRuzsq4w";
 const AFTERNOON_ID = "1FAIpQLScqRSKzrKzkfEiCsX3L42uQK0b8W_llbDo0VzQfiE0dEdm46g";
 const EVENING_ID = "1FAIpQLSezxO4GstYIV_VTy471IJNrUTtruFcbvU1-WHlfqhEEjVsvgQ";
 const ONLINE_ID = "1FAIpQLSdFfvOnrJeeZ1hAIBqqpXc1EJIYHCUkKtOMiM9fanLFtstgEA";
@@ -76,6 +81,7 @@ const gFormAction = (id: string) =>
 const gFormView = (id: string) =>
   `https://docs.google.com/forms/d/e/${id}/viewform`;
 
+const MORNING_ACTION = gFormAction(MORNING_ID);
 const AFTERNOON_ACTION = gFormAction(AFTERNOON_ID);
 const EVENING_ACTION = gFormAction(EVENING_ID);
 const ONLINE_ACTION = gFormAction(ONLINE_ID);
@@ -105,6 +111,41 @@ export const JAPANESE_COURSE_BENEFITS = [
 ] as const;
 
 export const JAPANESE_COURSE_PACKAGES: JapaneseCoursePackage[] = [
+  {
+    id: "morning",
+    shortTitle: "সকালের কোর্স",
+    title: "অনাবাসিক সকালের জাপানিজ ভাষা কোর্স",
+    intro:
+      "সকালের সময়ে জাপানিজ ভাষা শিখে জাপানে নিজের ভবিষ্যৎ গড়ুন।",
+    details: [
+      { label: "ক্লাসের সময়", value: "সকাল ১০:০০ থেকে দুপুর ১২:৩০ পর্যন্ত" },
+      { label: "মাসিক টিউশন ফি", value: "৮,০০০ টাকা" },
+      { label: "ভর্তি ফি", value: "৩,০০০ টাকা" },
+      {
+        label: "ভাষা কোর্সের মেয়াদ",
+        value: "৫ মাস (N5: ৩ মাস, N4: ২ মাস)",
+      },
+      { label: "ভাষা কোর্সের মোট খরচ", value: "৪০,০০০ টাকা" },
+    ],
+    skillBlock: {
+      title: "Skill Development (SSW)",
+      rows: [
+        { label: "মেয়াদ", value: "২ মাস" },
+        { label: "মোট খরচ", value: "১০,০০০ টাকা" },
+        { label: "ভর্তি ফি", value: "৩,০০০ টাকা" },
+        {
+          label: "নোট",
+          value:
+            "যাঁরা অন্য জায়গা থেকে ভাষা কোর্স করেছেন, তাঁরাও এখানে Skill Development করতে পারবেন।",
+        },
+      ],
+    },
+    cta: "আপনি যদি অনাবাসিক সকালের কোর্সের মাধ্যমে জাপানিজ ভাষা শিখে জাপানে নিজের ভবিষ্যৎ গড়তে চান, তাহলে নিচের ফর্মটি পূরণ করে আপনার আগ্রহের কথা জানান। আমাদের প্রতিনিধি আপনার সঙ্গে যোগাযোগ করবেন।",
+    showInterest: false,
+    simpleForm: true,
+    formAction: MORNING_ACTION,
+    formViewUrl: gFormView(MORNING_ID),
+  },
   {
     id: "afternoon",
     shortTitle: "দুপুরের কোর্স",
@@ -247,7 +288,7 @@ export type JapaneseCourseRegistrationPayload = {
   mobile: string;
   email?: string;
   address: string;
-  priorJapanese: "yes" | "no";
+  priorJapanese?: "yes" | "no";
   interest?: CourseInterest;
   comments?: string;
 };

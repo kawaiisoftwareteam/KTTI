@@ -33,6 +33,7 @@ export default function JapaneseCourseRegistrationForm({ course }: Props) {
   const [submitError, setSubmitError] = useState(false);
 
   const idPrefix = `jp-${course.id}`;
+  const simple = !!course.simpleForm;
 
   const reset = () => {
     setFullName("");
@@ -48,8 +49,8 @@ export default function JapaneseCourseRegistrationForm({ course }: Props) {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!priorJapanese) return;
-    if (course.showInterest && !interest) return;
+    if (!simple && !priorJapanese) return;
+    if (!simple && course.showInterest && !interest) return;
 
     setIsSubmitting(true);
     setSubmitError(false);
@@ -60,7 +61,7 @@ export default function JapaneseCourseRegistrationForm({ course }: Props) {
         mobile,
         email: email.trim() || undefined,
         address,
-        priorJapanese,
+        priorJapanese: priorJapanese || undefined,
         interest: course.showInterest
           ? (interest as CourseInterest)
           : undefined,
@@ -100,6 +101,64 @@ export default function JapaneseCourseRegistrationForm({ course }: Props) {
       <input type="hidden" name="course_id" value={course.id} readOnly />
       <input type="hidden" name="course_name" value={course.title} readOnly />
 
+      {simple ? (
+        <>
+          <div>
+            <label htmlFor={`${idPrefix}-name`} className={labelClass}>
+              আপনার নাম *
+            </label>
+            <input
+              id={`${idPrefix}-name`}
+              required
+              value={fullName}
+              onChange={(e) => setFullName(e.target.value)}
+              className={fieldClass}
+              autoComplete="name"
+            />
+          </div>
+          <div>
+            <label htmlFor={`${idPrefix}-address`} className={labelClass}>
+              আপনার ঠিকানা *
+            </label>
+            <input
+              id={`${idPrefix}-address`}
+              required
+              value={address}
+              onChange={(e) => setAddress(e.target.value)}
+              className={fieldClass}
+              autoComplete="street-address"
+            />
+          </div>
+          <div>
+            <label htmlFor={`${idPrefix}-mobile`} className={labelClass}>
+              আপনার মোবাইল নম্বর *
+            </label>
+            <input
+              id={`${idPrefix}-mobile`}
+              required
+              type="tel"
+              inputMode="tel"
+              value={mobile}
+              onChange={(e) => setMobile(e.target.value)}
+              className={fieldClass}
+              autoComplete="tel"
+            />
+          </div>
+          <div>
+            <label htmlFor={`${idPrefix}-comments`} className={labelClass}>
+              আপনার মন্তব্য
+            </label>
+            <textarea
+              id={`${idPrefix}-comments`}
+              rows={3}
+              value={comments}
+              onChange={(e) => setComments(e.target.value)}
+              className={`${fieldClass} min-h-[5rem] resize-y`}
+            />
+          </div>
+        </>
+      ) : (
+        <>
       <div>
         <label htmlFor={`${idPrefix}-name`} className={labelClass}>
           পূর্ণ নাম *
@@ -239,6 +298,8 @@ export default function JapaneseCourseRegistrationForm({ course }: Props) {
           className={`${fieldClass} min-h-[5rem] resize-y`}
         />
       </div>
+        </>
+      )}
 
       {submitError && (
         <p className="text-sm font-semibold text-[#A71728]" role="alert">
