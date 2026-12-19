@@ -32,7 +32,12 @@ export default function CoursesHub() {
     href: COURSE_META[idx].href,
     imageIcon: COURSE_META[idx].icon,
     imageUrl: COURSE_META[idx].imageUrl,
-  }));
+  }))
+    // These course pages are temporarily disabled; remove an href from this list to show it again.
+    .filter((course) => ![
+      "/courses/japanese-language-course",
+      "/courses/ssw-preparation-course",
+    ].includes(course.href));
 
   const faqs = copy.faqs;
 

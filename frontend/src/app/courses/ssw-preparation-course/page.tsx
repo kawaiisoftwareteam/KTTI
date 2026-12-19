@@ -1,3 +1,12 @@
+// TEMPORARILY DISABLED: SSW Preparation Course page is hidden for now.
+// To restore, delete the notFound() stub below and uncomment the original code.
+import { notFound } from "next/navigation";
+
+export default function SswPreparationCoursePage() {
+  notFound();
+}
+
+/*
 import type { Metadata } from "next";
 import SswPreparationCourseContent from "@/components/SswPreparationCourseContent";
 
@@ -88,3 +97,4 @@ export default function SSWCoursePage() {
     </>
   );
 }
+*/
