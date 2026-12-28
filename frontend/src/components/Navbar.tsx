@@ -178,7 +178,7 @@ export default function Navbar({ onOpenApply }: NavbarProps) {
       id: "programs",
       children: [
         { label: t.nav.coursesHub, href: "/courses/" },
-        // { label: t.nav.japaneseCourse, href: "/courses/japanese-language-course/" }, // temporarily disabled
+        { label: t.nav.japaneseCourse, href: "/japanese-language-course/" },
         // { label: t.nav.sswCourse, href: "/courses/ssw-preparation-course/" }, // temporarily disabled
         { label: t.nav.interviewCourse, href: "/courses/interview-preparation/" },
         { label: t.nav.studentVisaCourse, href: "/courses/student-visa-preparation/" },
