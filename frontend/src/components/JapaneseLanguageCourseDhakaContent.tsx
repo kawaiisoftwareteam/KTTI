@@ -54,14 +54,14 @@ const FEES: FeeRow[] = [
   { batch: "Online, 2 hours", course: "N4", duration: "3 months", total: "12,000", monthly: "4,000" },
   { batch: "Online, 2 hours", course: "Skill course", duration: "2 months", total: "8,000", monthly: "4,000" },
   {
-    batch: "Day, 5 hours (10:00 AM – 4:30 PM)",
+    batch: "Day, 5 hours (10:00 AM – 12:30 PM and 2:30 PM – 4:30 PM)",
     course: "N5",
     duration: "3 months",
-    total: "30,000",
-    monthly: "10,000",
+    total: "36,000",
+    monthly: "12,000",
   },
-  { batch: "Day, 5 hours", course: "N4", duration: "2 months", total: "20,000", monthly: "10,000" },
-  { batch: "Day, 5 hours", course: "Skill course", duration: "2 months", total: "10,000", monthly: "5,000" },
+  { batch: "Day, 5 hours", course: "N4", duration: "2 months", total: "24,000", monthly: "12,000" },
+  { batch: "Day, 5 hours", course: "Skill course", duration: "2 months", total: "12,000", monthly: "6,000" },
   {
     batch: "Residential (food and accommodation)",
     course: "Six-month course",
@@ -75,7 +75,7 @@ const FEES: FeeRow[] = [
 export const JAPANESE_COURSE_FAQS: Faq[] = [
   {
     q: "How much does a Japanese language course cost in Bangladesh?",
-    a: "At KTTI the Japanese language course fee starts from BDT 12,000 for the online N4 course and BDT 16,000 for the online N5 course. Non-residential classes in Dhaka range from BDT 15,000 to BDT 30,000, and the six-month residential course is BDT 1,50,000. An admission fee of BDT 3,000 applies.",
+    a: "At KTTI the Japanese language course fee starts from BDT 12,000 for the online N4 course and BDT 16,000 for the online N5 course. Non-residential classes in Dhaka range from BDT 15,000 to BDT 36,000, and the six-month residential course is BDT 1,50,000. An admission fee of BDT 3,000 applies.",
   },
   {
     q: "How long does it take to learn Japanese N5?",

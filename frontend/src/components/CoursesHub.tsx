@@ -8,9 +8,9 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import { getCoursesHub } from "@/i18n/coursesHubCopy";
 
 const COURSE_META = [
-  { href: "/courses/japanese-language-course", icon: <BookOpen className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1528164344705-47542687000d?q=80&w=800&auto=format&fit=crop" },
-  { href: "/courses/jlpt-n5-course", icon: <BookOpen className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?q=80&w=800&auto=format&fit=crop" },
-  { href: "/courses/jlpt-n4-course", icon: <BookOpen className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1613139474534-11005fb86259?q=80&w=800&auto=format&fit=crop" },
+  { href: "/japanese-language-course", icon: <BookOpen className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1528164344705-47542687000d?q=80&w=800&auto=format&fit=crop" },
+  { href: "/courses/japanese-language-course/jlpt-n5-course", icon: <BookOpen className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?q=80&w=800&auto=format&fit=crop" },
+  { href: "/courses/japanese-language-course/jlpt-n4-course", icon: <BookOpen className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1613139474534-11005fb86259?q=80&w=800&auto=format&fit=crop" },
   { href: "/courses/ssw-preparation-course", icon: <Briefcase className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800&auto=format&fit=crop" },
   { href: "/courses/interview-preparation", icon: <MessagesSquare className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=800&auto=format&fit=crop" },
   { href: "/courses/student-visa-preparation", icon: <GraduationCap className="w-10 h-10 stroke-[1.5]" />, imageUrl: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=800&auto=format&fit=crop" },
@@ -35,7 +35,6 @@ export default function CoursesHub() {
   }))
     // These course pages are temporarily disabled; remove an href from this list to show it again.
     .filter((course) => ![
-      "/courses/japanese-language-course",
       "/courses/ssw-preparation-course",
     ].includes(course.href));
 

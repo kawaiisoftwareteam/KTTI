@@ -5,7 +5,7 @@ const en = {
   title: "Japanese Language and",
   titleAccent: "Visa Training Courses",
   titleEnd: "in Bangladesh",
-  lead: "KTTI (Kawaii Training Institute) in Dhaka offers Japanese language courses, SSW visa preparation, Student Visa preparation, interview preparation, weekly mock tests and online mock interviews. Learn Japanese first, then train for your visa. Study as a residential, non-residential or online learner. Fees start from BDT 2,000 per month.",
+  lead: "KTTI (Kawaii Training Institute) in Dhaka offers Japanese language courses, SSW visa preparation, Student Visa preparation, interview preparation, weekly mock tests and online mock interviews. Learn Japanese first, then train for your visa. Study as a residential, non-residential or online learner. Fees start from BDT 4,000 per month.",
   pathTitle: "How to Go to Japan from Bangladesh",
   path: [
     "Learn Japanese. Without it, you cannot go to Japan.",
@@ -23,7 +23,7 @@ const en = {
       description:
         "Learn Japanese in Bangladesh with Bangladeshi and Japanese teachers. Classes run from beginner level to JLPT N3 and JFT Basic, with a weekly mock test and Japanese culture lessons.",
       tag: "Language",
-      quickFacts: "Residential, non-residential or online. From BDT 2,000 per month.",
+      quickFacts: "Residential, non-residential or online. From BDT 4,000 per month.",
     },
     {
       title: "JLPT N5 Course",
@@ -90,9 +90,9 @@ const en = {
   fee: "Fee",
   bestFor: "Best for",
   fees: [
-    { mode: "Residential", fee: "BDT 25,000 / month", best: "Learners from outside Dhaka. Stay and meals at KTTI." },
-    { mode: "Non-residential", fee: "BDT 8,000 / month", best: "Learners in or near Dhaka." },
-    { mode: "Online", fee: "BDT 2,000 / month", best: "Learners who cannot travel." },
+    { mode: "Residential", fee: "BDT 150,000 / 6 months", best: "Learners from outside Dhaka. Stay and meals at KTTI." },
+    { mode: "Non-residential", fee: "BDT 5,000 to 12,000 / month", best: "Learners in or near Dhaka." },
+    { mode: "Online", fee: "BDT 4,000 / month", best: "Learners who cannot travel." },
   ],
   feeNote: "Interview Preparation costs BDT 5,000. Contact KTTI for the latest fees and the next batch date.",
   whyTitle: "Why Learners Choose KTTI",
@@ -115,7 +115,7 @@ const en = {
     },
     {
       q: "How much does a Japanese language course cost at KTTI?",
-      a: "Residential is BDT 25,000 per month, non-residential is BDT 8,000 per month and online is BDT 2,000 per month. Contact KTTI to confirm current fees.",
+      a: "The 6-month residential course is BDT 150,000. Non-residential is BDT 5,000 to 12,000 per month, depending on the batch, and online is BDT 4,000 per month. A one-time admission fee of BDT 3,000 applies. Contact KTTI to confirm current fees.",
     },
     {
       q: "Can I join KTTI if I live outside Dhaka?",
@@ -129,7 +129,7 @@ const bn: typeof en = {
   title: "জাপানি ভাষা ও",
   titleAccent: "ভিসা প্রশিক্ষণ কোর্স",
   titleEnd: "বাংলাদেশে",
-  lead: "ঢাকার KTTI (কাওয়াই ট্রেনিং ইনস্টিটিউট) জাপানি ভাষা কোর্স, SSW ভিসা প্রস্তুতি, স্টুডেন্ট ভিসা প্রস্তুতি, ইন্টারভিউ প্রস্তুতি, সাপ্তাহিক মক টেস্ট ও অনলাইন মক ইন্টারভিউ দেয়। আগে জাপানি শিখুন, তারপর ভিসার জন্য প্রশিক্ষণ নিন। আবাসিক, নন-রেসিডেন্সিয়াল বা অনলাইনে পড়তে পারেন। ফি মাসে ২,০০০ টাকা থেকে।",
+  lead: "ঢাকার KTTI (কাওয়াই ট্রেনিং ইনস্টিটিউট) জাপানি ভাষা কোর্স, SSW ভিসা প্রস্তুতি, স্টুডেন্ট ভিসা প্রস্তুতি, ইন্টারভিউ প্রস্তুতি, সাপ্তাহিক মক টেস্ট ও অনলাইন মক ইন্টারভিউ দেয়। আগে জাপানি শিখুন, তারপর ভিসার জন্য প্রশিক্ষণ নিন। আবাসিক, নন-রেসিডেন্সিয়াল বা অনলাইনে পড়তে পারেন। ফি মাসে ৪,০০০ টাকা থেকে।",
   pathTitle: "বাংলাদেশ থেকে জাপানে যাওয়ার পথ",
   path: [
     "জাপানি শিখুন। ভাষা ছাড়া জাপানে যাওয়া যায় না।",
@@ -147,7 +147,7 @@ const bn: typeof en = {
       description:
         "বাংলাদেশি ও জাপানি শিক্ষকের সাথে বাংলাদেশে জাপানি শিখুন। ক্লাস শুরু থেকে JLPT N3 ও JFT Basic পর্যন্ত, সাপ্তাহিক মক টেস্ট ও জাপানি সংস্কৃতির পাঠসহ।",
       tag: "ভাষা",
-      quickFacts: "আবাসিক, নন-রেসিডেন্সিয়াল বা অনলাইন। মাসে ২,০০০ টাকা থেকে।",
+      quickFacts: "আবাসিক, নন-রেসিডেন্সিয়াল বা অনলাইন। মাসে ৪,০০০ টাকা থেকে।",
     },
     {
       title: "JLPT N5 কোর্স",
@@ -214,9 +214,9 @@ const bn: typeof en = {
   fee: "ফি",
   bestFor: "যাঁদের জন্য",
   fees: [
-    { mode: "আবাসিক", fee: "মাসে ২৫,০০০ টাকা", best: "ঢাকার বাইরের শিক্ষার্থী। KTTI-তে থাকা ও খাবার।" },
-    { mode: "নন-রেসিডেন্সিয়াল", fee: "মাসে ৮,০০০ টাকা", best: "ঢাকা বা আশপাশের শিক্ষার্থী।" },
-    { mode: "অনলাইন", fee: "মাসে ২,০০০ টাকা", best: "যাঁরা আসতে পারেন না।" },
+    { mode: "আবাসিক", fee: "৬ মাসে ১,৫০,০০০ টাকা", best: "ঢাকার বাইরের শিক্ষার্থী। KTTI-তে থাকা ও খাবার।" },
+    { mode: "নন-রেসিডেন্সিয়াল", fee: "মাসে ৫,০০০ থেকে ১২,০০০ টাকা", best: "ঢাকা বা আশপাশের শিক্ষার্থী।" },
+    { mode: "অনলাইন", fee: "মাসে ৪,০০০ টাকা", best: "যাঁরা আসতে পারেন না।" },
   ],
   feeNote: "ইন্টারভিউ প্রস্তুতির ফি ৫,০০০ টাকা। সর্বশেষ ফি ও পরের ব্যাচের তারিখ জানতে KTTI-তে যোগাযোগ করুন।",
   whyTitle: "শিক্ষার্থীরা KTTI বেছে নেন কেন",
@@ -239,7 +239,7 @@ const bn: typeof en = {
     },
     {
       q: "KTTI-তে জাপানি ভাষা কোর্সের ফি কত?",
-      a: "আবাসিক মাসে ২৫,০০০ টাকা, নন-রেসিডেন্সিয়াল মাসে ৮,০০০ টাকা, অনলাইন মাসে ২,০০০ টাকা। বর্তমান ফি নিশ্চিত করতে KTTI-তে যোগাযোগ করুন।",
+      a: "৬ মাসের আবাসিক কোর্স ১,৫০,০০০ টাকা। নন-রেসিডেন্সিয়াল ব্যাচ অনুযায়ী মাসে ৫,০০০ থেকে ১২,০০০ টাকা, অনলাইন মাসে ৪,০০০ টাকা। এককালীন ভর্তি ফি ৩,০০০ টাকা। বর্তমান ফি নিশ্চিত করতে KTTI-তে যোগাযোগ করুন।",
     },
     {
       q: "ঢাকার বাইরে থাকলে কি KTTI-তে যোগ দেওয়া যায়?",
@@ -253,7 +253,7 @@ const jp: typeof en = {
   title: "日本語と",
   titleAccent: "ビザ訓練コース",
   titleEnd: "バングラデシュ",
-  lead: "ダッカのKTTI（カワイ・トレーニング・インスティテュート）は、日本語コース、特定技能ビザ準備、留学ビザ準備、面接対策、週次模擬試験、オンライン模擬面接を提供します。先に日本語を学び、そのあとビザの訓練を受けます。寮、通学、オンラインから選べます。受講料は月2,000タカから。",
+  lead: "ダッカのKTTI（カワイ・トレーニング・インスティテュート）は、日本語コース、特定技能ビザ準備、留学ビザ準備、面接対策、週次模擬試験、オンライン模擬面接を提供します。先に日本語を学び、そのあとビザの訓練を受けます。寮、通学、オンラインから選べます。受講料は月4,000タカから。",
   pathTitle: "バングラデシュから日本へ行く道",
   path: [
     "日本語を学ぶ。日本語がなければ日本へは行けません。",
@@ -271,7 +271,7 @@ const jp: typeof en = {
       description:
         "バングラデシュ人と日本人の講師と、バングラデシュで日本語を学びます。初級からJLPT N3とJFT-Basicまで。週次模擬試験と日本文化の授業があります。",
       tag: "言語",
-      quickFacts: "寮・通学・オンライン。月2,000タカから。",
+      quickFacts: "寮・通学・オンライン。月4,000タカから。",
     },
     {
       title: "JLPT N5コース",
@@ -338,9 +338,9 @@ const jp: typeof en = {
   fee: "費用",
   bestFor: "向いている人",
   fees: [
-    { mode: "寮付き", fee: "月25,000タカ", best: "ダッカ以外の学習者。KTTIで宿泊と食事。" },
-    { mode: "通学", fee: "月8,000タカ", best: "ダッカ市内または近郊の学習者。" },
-    { mode: "オンライン", fee: "月2,000タカ", best: "通えない学習者。" },
+    { mode: "寮付き", fee: "6か月150,000タカ", best: "ダッカ以外の学習者。KTTIで宿泊と食事。" },
+    { mode: "通学", fee: "月5,000〜12,000タカ", best: "ダッカ市内または近郊の学習者。" },
+    { mode: "オンライン", fee: "月4,000タカ", best: "通えない学習者。" },
   ],
   feeNote: "面接対策は5,000タカです。最新の費用と次の開講日はKTTIにお問い合わせください。",
   whyTitle: "学習者がKTTIを選ぶ理由",
@@ -363,7 +363,7 @@ const jp: typeof en = {
     },
     {
       q: "KTTIの日本語コースの費用は？",
-      a: "寮付きは月25,000タカ、通学は月8,000タカ、オンラインは月2,000タカです。最新の費用はKTTIにご確認ください。",
+      a: "6か月の寮付きコースは150,000タカです。通学はクラスにより月5,000〜12,000タカ、オンラインは月4,000タカです。別途、入学金3,000タカ（初回のみ）が必要です。最新の費用はKTTIにご確認ください。",
     },
     {
       q: "ダッカ以外に住んでいても入れますか？",
